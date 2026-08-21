@@ -3,6 +3,9 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { cn } from "@/lib/utils";
+import { GoogleAnalytics } from '@next/third-parties/google'
+
+
 
 const monsterTruck = localFont({
   src: "./fonts/monstertruck.ttf",
@@ -36,8 +39,10 @@ export default function RootLayout({
         monsterTruck.variable
       )}
     >
+      
       <body>
         <ThemeProvider>{children}</ThemeProvider>
+        <GoogleAnalytics gaId="G-RL53WRWQDX" />
       </body>
     </html>
   );
