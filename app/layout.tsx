@@ -42,7 +42,7 @@ export default function RootLayout({
       
       <body>
         <ThemeProvider>{children}</ThemeProvider>
-        <GoogleAnalytics gaId="G-RL53WRWQDX" />
+        <GoogleAnalytics gaId="G-RB09SYKME3" />
       </body>
     </html>
   );
