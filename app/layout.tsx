@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
@@ -6,7 +7,79 @@ import { cn } from "@/lib/utils";
 import { GoogleAnalytics } from '@next/third-parties/google'
 import Script from "next/script";
 
-
+export const metadata: Metadata = {
+  metadataBase: new URL("https://glossyautogroup.com"),
+  applicationName: "Glossy Auto Pangkalan Bun",
+  title: {
+    default: "Glossy Auto Pangkalan Bun | Salon Mobil, Detailing, Variasi & Bengkel Mobil",
+    template: "%s | Glossy Auto Pangkalan Bun",
+  },
+  description:
+    "Glossy Auto Pangkalan Bun adalah bengkel mobil, variasi mobil, salon mobil, detailing mobil, cuci mobil, repaint mobil, cat mobil, coating mobil, dan modifikasi mobil terpercaya di Pangkalan Bun untuk kebutuhan perawatan, estetika, dan performa kendaraan Anda.",
+  keywords: [
+    "bengkel mobil Pangkalan Bun",
+    "bengkel variasi mobil Pangkalan Bun",
+    "variasi mobil Pangkalan Bun",
+    "modifikasi mobil Pangkalan Bun",
+    "repaint mobil Pangkalan Bun",
+    "cat mobil Pangkalan Bun",
+    "cat body mobil Pangkalan Bun",
+    "coating mobil Pangkalan Bun",
+    "ceramic coating mobil Pangkalan Bun",
+    "nano coating mobil Pangkalan Bun",
+    "salon mobil Pangkalan Bun",
+    "detailing mobil Pangkalan Bun",
+    "auto detailing Pangkalan Bun",
+    "car detailing Pangkalan Bun",
+    "cuci mobil Pangkalan Bun",
+    "wash car Pangkalan Bun",
+    "servis mobil Pangkalan Bun",
+    "repair mobil Pangkalan Bun",
+    "kaca film mobil Pangkalan Bun",
+    "pasang kaca film mobil Pangkalan Bun",
+    "audio mobil Pangkalan Bun",
+    "head unit android Pangkalan Bun",
+    "lampu mobil Pangkalan Bun",
+    "stiker mobil Pangkalan Bun",
+    "wrapping mobil Pangkalan Bun",
+    "karpet mobil premium Pangkalan Bun",
+    "anti karat mobil Pangkalan Bun",
+    "interior mobil Pangkalan Bun",
+    "eksterior mobil Pangkalan Bun",
+    "body kit mobil Pangkalan Bun",
+    "velg mobil Pangkalan Bun",
+    "aksesori mobil Pangkalan Bun",
+    "Glossy Auto Pangkalan Bun",
+    "Glossy Auto Group Pangkalan Bun",
+    "pangkalan bun salon mobil",
+    "pangkalan bun detailing mobil",
+    "bengkel cat mobil pangkalan bun",
+    "cuci mobil pangkalan bun",
+    "variasi mobil pangkalan bun"
+  ],
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: "Glossy Auto Pangkalan Bun",
+    description:
+      "Bengkel mobil, variasi mobil, repaint mobil, cat mobil, coating mobil, detailing mobil, cuci mobil, dan salon mobil di Pangkalan Bun.",
+    url: "/",
+    siteName: "Glossy Auto",
+    locale: "id_ID",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Glossy Auto Pangkalan Bun",
+    description:
+      "Bengkel mobil, variasi mobil, repaint mobil, cat mobil, coating mobil, detailing mobil, cuci mobil, dan salon mobil di Pangkalan Bun.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 const monsterTruck = localFont({
   src: "./fonts/monstertruck.ttf",
@@ -31,7 +104,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="id"
       suppressHydrationWarning
       className={cn(
         "antialiased",

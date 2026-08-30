@@ -125,7 +125,10 @@ export default function Home() {
          GLOSSY AUTO
         </h1>
           <p className="mt-1 text-[17px] font-medium tracking-[0.18em] text-white/80 sm:text-[22px]">
-            Variasi Mobil & Salon Mobil
+            Salon Mobil, Detailing, Variasi & Bengkel Mobil Pangkalan Bun
+          </p>
+          <p className="mx-auto mt-3 max-w-3xl text-sm leading-6 text-white/80 sm:text-base">
+            Ahli bengkel mobil, variasi mobil, repaint atau cat mobil, coating mobil, detailing mobil, cuci mobil, salon mobil, kaca film, audio mobil, dan modifikasi kendaraan di Pangkalan Bun untuk kebutuhan perawatan, estetika, serta performa mobil Anda.
           </p>
 
   
@@ -280,7 +283,7 @@ export default function Home() {
           </p>
 
           <p className="mt-1 text-[14px] text-white/80">
-            Variasi Mobil & Salon Mobil
+            Salon Mobil, Detailing & Variasi Mobil Pangkalan Bun
           </p>
         </footer>
       </div>
