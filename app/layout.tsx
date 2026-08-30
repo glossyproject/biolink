@@ -5,6 +5,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { cn } from "@/lib/utils";
 import { GoogleAnalytics } from '@next/third-parties/google'
 import Script from "next/script";
+import { Analytics } from '@vercel/analytics/next';
 
 
 
@@ -44,6 +45,7 @@ export default function RootLayout({
       <body>
         <ThemeProvider>{children}</ThemeProvider>
         <GoogleAnalytics gaId="G-RB09SYKME3" />
+        <Analytics />
         <Script
           id="tiktok-pixel"
           strategy="afterInteractive"
