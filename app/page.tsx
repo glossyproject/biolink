@@ -89,9 +89,39 @@ const menus = [
 ]
 
 export default function Home() {
+  const businessSchema = {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    name: "Glossy Auto Pangkalan Bun",
+    image: "https://glossyautogroup.com/images/glossyauto-logo.png",
+    description:
+      "Glossy Auto Pangkalan Bun adalah bengkel mobil, variasi mobil, salon mobil, detailing mobil, cuci mobil, repaint mobil, cat mobil, coating mobil, dan modifikasi mobil di Pangkalan Bun.",
+    areaServed: "Pangkalan Bun, Kalimantan Tengah",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Pangkalan Bun",
+      addressRegion: "Kalimantan Tengah",
+      addressCountry: "ID",
+    },
+    telephone: "+6285215202324",
+    url: "https://glossyautogroup.com",
+    sameAs: [
+      "https://www.instagram.com/glossyauto/",
+      "https://www.tiktok.com/@glossyauto",
+      "https://www.youtube.com/@glossyautodetailing5257",
+    ],
+    priceRange: "$$",
+    openingHours: "Mo-Sa 08:00-20:00",
+  };
+
   return (
     // Pembungkus utama dibuat full-width tanpa border & tanpa rounded
-    <main className="relative min-h-screen w-full overflow-hidden bg-[#050708] text-white">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(businessSchema) }}
+      />
+      <main className="relative min-h-screen w-full overflow-hidden bg-[#050708] text-white">
 
       {/* HERO BACKGROUND (Melebar Penuh Layar) */}
       <div className="absolute inset-x-0 top-0 h-[520px]">
@@ -125,10 +155,10 @@ export default function Home() {
          GLOSSY AUTO
         </h1>
           <p className="mt-1 text-[17px] font-medium tracking-[0.18em] text-white/80 sm:text-[22px]">
-            Salon Mobil, Detailing, Variasi & Bengkel Mobil Pangkalan Bun
+            Bengkel Mobil, Variasi Mobil, Detailing & Salon Mobil Pangkalan Bun
           </p>
           <p className="mx-auto mt-3 max-w-3xl text-sm leading-6 text-white/80 sm:text-base">
-            Ahli bengkel mobil, variasi mobil, repaint atau cat mobil, coating mobil, detailing mobil, cuci mobil, salon mobil, kaca film, audio mobil, dan modifikasi kendaraan di Pangkalan Bun untuk kebutuhan perawatan, estetika, serta performa mobil Anda.
+            Glossy Auto Pangkalan Bun adalah bengkel mobil, variasi mobil, detailing mobil, cuci mobil, repaint mobil, cat mobil, coating mobil, salon mobil, dan modifikasi mobil terpercaya di Pangkalan Bun untuk perawatan, estetika, dan performa kendaraan Anda.
           </p>
 
   
@@ -288,6 +318,7 @@ export default function Home() {
         </footer>
       </div>
     </main>
+    </>
   )
 }
 
