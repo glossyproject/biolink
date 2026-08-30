@@ -5,6 +5,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { cn } from "@/lib/utils";
 import { GoogleAnalytics } from '@next/third-parties/google'
 import Script from "next/script";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 
 
@@ -43,6 +44,7 @@ export default function RootLayout({
       
       <body>
         <ThemeProvider>{children}</ThemeProvider>
+        <SpeedInsights />
         <GoogleAnalytics gaId="G-RB09SYKME3" />
         <Script
           id="tiktok-pixel"
